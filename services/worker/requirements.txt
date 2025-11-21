@@ -1,0 +1,4 @@
+kafka-python==2.0.2
+SQLAlchemy==2.0.35
+requests==2.32.3
+orjson==3.10.7

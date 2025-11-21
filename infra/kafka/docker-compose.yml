@@ -1,0 +1,18 @@
+version: "3.8"
+services:
+  redpanda:
+    image: redpandadata/redpanda:v24.2.9
+    container_name: redpanda
+    command: >-
+      redpanda start
+      --mode dev-container
+      --overprovisioned
+      --smp 1
+      --memory 1G
+      --reserve-memory 0M
+      --node-id 0
+      --check=false
+    ports:
+      - "9092:9092"   # Kafka API
+      - "9644:9644"   # Admin
+    restart: unless-stopped
